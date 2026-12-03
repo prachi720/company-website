@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenBuild Studio | Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="brand-title">Green<span>Build</span></a>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">&#9776;</button>
+    <ul class="menu-list" id="menuList">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="current-page">Contact</a></li>
+    </ul>
+  </header>
+
+  <main class="page-wrapper">
+    <div class="heading-block">
+      <h1>Start Your Project</h1>
+      <p>Tell us about your plot, timeline, and sustainability goals.</p>
+    </div>
+
+    <div class="contact-layout">
+      <div class="info-box">
+        <h3>Studio Office</h3>
+        <p style="margin-bottom: 1rem;">402 Eco Plaza, Vesu Main Road,<br>Surat, Gujarat 395007</p>
+        <p><strong>Email:</strong> hello@greenbuildstudio.in</p>
+        <p><strong>Phone:</strong> +91 98250 12345</p>
+        <p style="margin-top: 1rem; color: var(--text-muted);">Mon – Sat: 10:00 AM to 6:30 PM</p>
+      </div>
+
+      <form class="inquiry-form" id="inquiryForm" novalidate>
+        <div class="field-wrap">
+          <label for="clientName">Full Name</label>
+          <input type="text" id="clientName" placeholder="e.g., Karan Mehta">
+          <span class="validation-err" id="clientNameErr"></span>
+        </div>
+
+        <div class="field-wrap">
+          <label for="clientEmail">Email Address</label>
+          <input type="email" id="clientEmail" placeholder="karan@example.com">
+          <span class="validation-err" id="clientEmailErr"></span>
+        </div>
+
+        <div class="field-wrap">
+          <label for="clientPhone">10-Digit Phone Number</label>
+          <input type="tel" id="clientPhone" placeholder="9876543210">
+          <span class="validation-err" id="clientPhoneErr"></span>
+        </div>
+
+        <div class="field-wrap">
+          <label for="projectType">Project Category</label>
+          <select id="projectType">
+            <option value="residential">New Residential Home</option>
+            <option value="commercial">Commercial Workspace</option>
+            <option value="renovation">Green Renovation</option>
+          </select>
+        </div>
+
+        <div class="field-wrap">
+          <label for="projectDetails">Project Summary</label>
+          <textarea id="projectDetails" rows="4" placeholder="Share plot size, location, or requirements..."></textarea>
+          <span class="validation-err" id="projectDetailsErr"></span>
+        </div>
+
+        <button type="submit" class="cta-button" style="width: 100%;">Submit Inquiry</button>
+        <p class="confirmation-box" id="submitFeedback"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 GreenBuild Architecture Studio. Surat, India.</p>
+    <div class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
